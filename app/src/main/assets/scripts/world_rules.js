@@ -1,16 +1,12 @@
 const GameConfig = {
-    gravity: 24.0,
-    chunkWidth: 16,
+    gravity: 28.0,
+    reachDistance: 5.5,
+    breakTimeMs: 450,
     blocks: {
-        0: "air",
-        1: "grass",
-        2: "dirt",
-        3: "stone"
+        0: { name: "empty", solid: false },
+        1: { name: "grass", solid: true },
+        2: { name: "dirt",  solid: true },
+        3: { name: "stone", solid: true },
+        4: { name: "wood",  solid: true }
     }
 };
-
-function onWorldReady(width, height) {
-    return {
-        message: `Mundo cargado (${width}x${height}) con gravedad ${GameConfig.gravity}`
-    };
-}
