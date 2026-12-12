@@ -5,12 +5,12 @@
     android:viewportWidth="16"
     android:viewportHeight="16">
 
-    <!-- Base de tierra marrón (2D plano) -->
+    <!-- Tierra marrón -->
     <path
         android:fillColor="#795548"
         android:pathData="M0,0h16v16h-16z" />
 
-    <!-- Variaciones de tierra -->
+    <!-- Matices de tierra -->
     <path
         android:fillColor="#5D4037"
         android:pathData="M1,8h3v2h-3z M10,11h4v2h-4z M5,13h2v2h-2z" />
@@ -23,12 +23,12 @@
         android:fillColor="#4CAF50"
         android:pathData="M0,0h16v4h-16z" />
 
-    <!-- Borde irregular de pasto cayendo sobre la tierra -->
+    <!-- Borde irregular de pasto -->
     <path
         android:fillColor="#4CAF50"
         android:pathData="M1,4h2v2h-2z M6,4h2v3h-2z M12,4h2v2h-2z" />
 
-    <!-- Brillo sutil arriba -->
+    <!-- Brillo superior -->
     <path
         android:fillColor="#81C784"
         android:pathData="M0,0h16v1h-16z" />
