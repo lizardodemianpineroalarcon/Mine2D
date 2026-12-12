@@ -1,0 +1,11 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Librerías compiladas de Rust (se generan en el build)
+app/src/main/jniLibs/
+core-rust/target/
